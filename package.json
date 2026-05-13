@@ -1,0 +1,337 @@
+{
+  "name": "lingo-pilot",
+  "displayName": "LingoPilot",
+  "description": "A workflow-first AI translation extension for technical reading and writing in VS Code.",
+  "version": "0.1.0",
+  "publisher": "justryit4whatever",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/justryit4whatever/LingoPilot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/justryit4whatever/LingoPilot/issues"
+  },
+  "homepage": "https://github.com/justryit4whatever/LingoPilot#readme",
+  "keywords": [
+    "vscode",
+    "translation",
+    "ai",
+    "i18n",
+    "localization",
+    "developer-tools"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "icon": "media/icon.png",
+  "activationEvents": [
+    "onCommand:aiTranslator.translateSelection",
+    "onCommand:aiTranslator.replaceInline",
+    "onCommand:aiTranslator.insertBilingual",
+    "onCommand:aiTranslator.translateDocumentSmart",
+    "onCommand:aiTranslator.translateGitDiff",
+    "onCommand:aiTranslator.syncI18nJson",
+    "onCommand:aiTranslator.updateI18nJson",
+    "onCommand:aiTranslator.translateUiStrings",
+    "onCommand:aiTranslator.translateImageText",
+    "onCommand:aiTranslator.addGlossaryTerm",
+    "onCommand:aiTranslator.initWorkspaceMemory",
+    "onCommand:aiTranslator.openGlossary",
+    "onCommand:aiTranslator.openStyleGuide",
+    "onCommand:aiTranslator.configureProvider",
+    "onCommand:aiTranslator.setApiKey",
+    "onCommand:aiTranslator.clearApiKey",
+    "onCommand:aiTranslator.testConnection",
+    "onCommand:aiTranslator.showTranslationMemory",
+    "onCommand:aiTranslator.editTranslationMemoryEntry",
+    "onCommand:aiTranslator.deleteTranslationMemoryEntry",
+    "onCommand:aiTranslator.importTranslationMemory",
+    "onCommand:aiTranslator.exportTranslationMemory",
+    "onCommand:aiTranslator.clearTranslationMemory",
+    "onCommand:aiTranslator.copyLastTranslation",
+    "onCommand:aiTranslator.clearPeek",
+    "onLanguage:markdown",
+    "onLanguage:plaintext",
+    "onLanguage:typescript",
+    "onLanguage:javascript",
+    "onLanguage:typescriptreact",
+    "onLanguage:javascriptreact",
+    "onLanguage:json",
+    "onLanguage:jsonc",
+    "onLanguage:python",
+    "onLanguage:go",
+    "onLanguage:rust",
+    "onLanguage:java",
+    "onLanguage:csharp",
+    "onLanguage:cpp",
+    "onLanguage:c",
+    "onLanguage:yaml",
+    "onLanguage:shellscript"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiTranslator.translateSelection",
+        "title": "LingoPilot: Translate Selection"
+      },
+      {
+        "command": "aiTranslator.replaceInline",
+        "title": "LingoPilot: Replace Selection Inline"
+      },
+      {
+        "command": "aiTranslator.insertBilingual",
+        "title": "LingoPilot: Insert Bilingual Translation"
+      },
+      {
+        "command": "aiTranslator.translateDocumentSmart",
+        "title": "LingoPilot: Translate Comments and Docs"
+      },
+      {
+        "command": "aiTranslator.translateGitDiff",
+        "title": "LingoPilot: Translate Git Diff"
+      },
+      {
+        "command": "aiTranslator.syncI18nJson",
+        "title": "LingoPilot: Generate Locale JSON"
+      },
+      {
+        "command": "aiTranslator.updateI18nJson",
+        "title": "LingoPilot: Update Existing Locale JSON"
+      },
+      {
+        "command": "aiTranslator.translateUiStrings",
+        "title": "LingoPilot: Translate UI Strings"
+      },
+      {
+        "command": "aiTranslator.translateImageText",
+        "title": "LingoPilot: Translate Image Text"
+      },
+      {
+        "command": "aiTranslator.addGlossaryTerm",
+        "title": "LingoPilot: Add Glossary Term"
+      },
+      {
+        "command": "aiTranslator.initWorkspaceMemory",
+        "title": "LingoPilot: Initialize Workspace Memory"
+      },
+      {
+        "command": "aiTranslator.openGlossary",
+        "title": "LingoPilot: Open Glossary"
+      },
+      {
+        "command": "aiTranslator.openStyleGuide",
+        "title": "LingoPilot: Open Style Guide"
+      },
+      {
+        "command": "aiTranslator.configureProvider",
+        "title": "LingoPilot: Configure Provider"
+      },
+      {
+        "command": "aiTranslator.setApiKey",
+        "title": "LingoPilot: Set API Key"
+      },
+      {
+        "command": "aiTranslator.clearApiKey",
+        "title": "LingoPilot: Clear Stored API Key"
+      },
+      {
+        "command": "aiTranslator.testConnection",
+        "title": "LingoPilot: Test Connection"
+      },
+      {
+        "command": "aiTranslator.showTranslationMemory",
+        "title": "LingoPilot: Show Translation Memory"
+      },
+      {
+        "command": "aiTranslator.editTranslationMemoryEntry",
+        "title": "LingoPilot: Edit Translation Memory Entry"
+      },
+      {
+        "command": "aiTranslator.deleteTranslationMemoryEntry",
+        "title": "LingoPilot: Delete Translation Memory Entry"
+      },
+      {
+        "command": "aiTranslator.importTranslationMemory",
+        "title": "LingoPilot: Import Translation Memory"
+      },
+      {
+        "command": "aiTranslator.exportTranslationMemory",
+        "title": "LingoPilot: Export Translation Memory"
+      },
+      {
+        "command": "aiTranslator.clearTranslationMemory",
+        "title": "LingoPilot: Clear Translation Memory"
+      },
+      {
+        "command": "aiTranslator.copyLastTranslation",
+        "title": "LingoPilot: Copy Last Translation"
+      },
+      {
+        "command": "aiTranslator.clearPeek",
+        "title": "LingoPilot: Clear Translation Peek"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "aiTranslator.translateSelection",
+        "key": "ctrl+alt+t",
+        "mac": "cmd+alt+t",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "aiTranslator.replaceInline",
+        "key": "ctrl+alt+r",
+        "mac": "cmd+alt+r",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "aiTranslator.insertBilingual",
+        "key": "ctrl+alt+b",
+        "mac": "cmd+alt+b",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "aiTranslator.translateDocumentSmart",
+        "key": "ctrl+alt+d",
+        "mac": "cmd+alt+d",
+        "when": "editorTextFocus"
+      }
+    ],
+    "configuration": {
+      "title": "LingoPilot",
+      "properties": {
+        "aiTranslator.apiKey": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "Legacy API key setting for an OpenAI-compatible endpoint. Prefer `LingoPilot: Set API Key`, which stores the key in VS Code SecretStorage."
+        },
+        "aiTranslator.baseUrl": {
+          "type": "string",
+          "default": "https://api.openai.com/v1",
+          "markdownDescription": "Base URL for an OpenAI-compatible API, for example `https://api.openai.com/v1` or a private gateway."
+        },
+        "aiTranslator.model": {
+          "type": "string",
+          "default": "gpt-4.1-mini",
+          "markdownDescription": "Model name sent to the OpenAI-compatible API."
+        },
+        "aiTranslator.targetLanguage": {
+          "type": "string",
+          "default": "Simplified Chinese",
+          "markdownDescription": "Default target language."
+        },
+        "aiTranslator.sourceLanguage": {
+          "type": "string",
+          "default": "auto",
+          "markdownDescription": "Default source language. Use `auto` for automatic detection."
+        },
+        "aiTranslator.temperature": {
+          "type": "number",
+          "default": 0.1,
+          "minimum": 0,
+          "maximum": 2
+        },
+        "aiTranslator.timeoutMs": {
+          "type": "number",
+          "default": 20000,
+          "minimum": 1000
+        },
+        "aiTranslator.hover.enabled": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Translate hovered selected text. Results are cached."
+        },
+        "aiTranslator.hover.requireSelection": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Only run hover translation when the cursor is hovering over an active editor selection. Disable this for word hover translation."
+        },
+        "aiTranslator.hover.minLength": {
+          "type": "number",
+          "default": 4,
+          "minimum": 1
+        },
+        "aiTranslator.hover.maxLength": {
+          "type": "number",
+          "default": 120,
+          "minimum": 1
+        },
+        "aiTranslator.context.linesBefore": {
+          "type": "number",
+          "default": 4,
+          "minimum": 0,
+          "maximum": 30
+        },
+        "aiTranslator.context.linesAfter": {
+          "type": "number",
+          "default": 4,
+          "minimum": 0,
+          "maximum": 30
+        },
+        "aiTranslator.cache.enabled": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Cache identical translation requests during the current VS Code session."
+        },
+        "aiTranslator.document.maxSegments": {
+          "type": "number",
+          "default": 80,
+          "minimum": 1,
+          "markdownDescription": "Maximum comments or documentation lines translated by one smart document translation command."
+        },
+        "aiTranslator.peek.maxInlineLength": {
+          "type": "number",
+          "default": 180,
+          "minimum": 20,
+          "markdownDescription": "Maximum single-line translation length shown as an inline peek. Longer translations open in a side preview."
+        },
+        "aiTranslator.actions.showAfterSelection": {
+          "type": "boolean",
+          "default": false,
+          "markdownDescription": "Show Copy/Replace/Insert Bilingual actions after selection translation. Disabled by default to keep selection translation non-intrusive."
+        }
+      }
+    },
+    "menus": {
+      "editor/context": [
+        {
+          "command": "aiTranslator.translateSelection",
+          "group": "navigation@10",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "aiTranslator.replaceInline",
+          "group": "navigation@11",
+          "when": "editorHasSelection"
+        },
+        {
+          "command": "aiTranslator.insertBilingual",
+          "group": "navigation@12",
+          "when": "editorHasSelection"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "tsc -p ./ --noEmit",
+    "test": "npm run compile && node test/protection.test.js && node test/i18n-core.test.js && node test/ui-string-core.test.js && node test/document-core.test.js && node test/package-manifest.test.js",
+    "test:package": "npm run compile && node test/package-manifest.test.js",
+    "smoke:extension-host": "bash scripts/smoke-extension-host.sh",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}

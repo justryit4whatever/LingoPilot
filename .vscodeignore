@@ -1,0 +1,15 @@
+src/**
+*.ts
+tsconfig.json
+.ai-translator/**
+test/**
+scripts/**
+.gitignore
+.npmignore
+package-lock.json
+CONTRIBUTING.md
+SECURITY.md
+CODE_OF_CONDUCT.md
+*.vsix
+*.tgz
+.DS_Store
