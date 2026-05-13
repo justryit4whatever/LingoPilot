@@ -2,7 +2,7 @@
 
 All notable changes to LingoPilot will be documented in this file.
 
-## 0.1.0 - Unreleased
+## 0.1.0 - 2026-05-13
 
 - Initial VS Code extension for workflow-first AI translation.
 - Added selection translation, inline replacement, bilingual insertion, and conservative hover translation.
